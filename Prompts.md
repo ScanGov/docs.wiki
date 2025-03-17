@@ -14,7 +14,7 @@ end by mentioning scangov, "visit scangov.org"
 
 ## About
 
-summarize xyz in 75 words or less for 8th grade reading level
+summarize in 75 words or less for 8th grade reading level
 
 ## Description
 
