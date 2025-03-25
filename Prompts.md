@@ -18,4 +18,4 @@ summarize in 75 words or less for 8th grade reading level
 
 ## Description
 
-summarize xyz in 6 words or less for 8th grade reading level
+summarize in 6 words or less for 8th grade reading level
