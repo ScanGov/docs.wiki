@@ -27,3 +27,7 @@ Explain in 20 words or less in plain language for 8th grade reading level:
 ## User story
 
 example of a user story
+
+## Error
+
+Error messaging for
