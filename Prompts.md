@@ -22,7 +22,7 @@ summarize in 75 words or less for 8th grade reading level
 
 ## Why
 
-Explain in 20 words or less in plain language for 8th grade reading level: 
+Explain in 20 words or less in plain language for 8th grade reading level why it's important
 
 ## User story
 
