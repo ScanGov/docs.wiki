@@ -34,7 +34,7 @@ Error messaging for
 
 ## Code
 
-Sample line of code
+Sample code in this format: `<code>&lt;html lang=\"en\"&gt;</code>`
 
 ## Links
 
