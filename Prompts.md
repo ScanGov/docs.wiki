@@ -26,8 +26,12 @@ Explain in 20 words or less in plain language for 8th grade reading level why it
 
 ## User story
 
-example of a user story
+user story for
 
 ## Error
 
 Error messaging for
+
+## Code
+
+Sample line of code
