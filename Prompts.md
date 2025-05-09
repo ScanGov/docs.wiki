@@ -30,7 +30,7 @@ user story for
 
 ## Error
 
-Error messaging for
+Error message when it doesn't work
 
 ## Code
 
