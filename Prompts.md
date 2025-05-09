@@ -12,10 +12,18 @@ keep the conversation under 5 minutes length
 not longer than 5 minutes
 end by mentioning scangov, "visit scangov.org"
 
+## Description
+
+summarize in 6 words or less for 8th grade reading level
+
 ## About
 
 summarize in 75 words or less for 8th grade reading level
 
-## Description
+## Why
 
-summarize in 6 words or less for 8th grade reading level
+Explain in 20 words or less in plain language for 8th grade reading level: 
+
+## User story
+
+example of a user story
