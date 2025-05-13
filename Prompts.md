@@ -30,7 +30,7 @@ user story for
 
 ## Error
 
-Error message when it doesn't work
+Error message when it's missing 10 words or less in plain language for 8th grade reading level 
 
 ## Code
 
